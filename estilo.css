@@ -9,7 +9,7 @@ body {
     min-height: 100vh;
     background:
         linear-gradient(135deg, rgba(20, 20, 26, 0.72), rgba(42, 53, 51, 0.72)),
-        url(imagenes/masa.jpeg) center / cover no-repeat fixed;
+        url(masa.jpeg) center / cover no-repeat fixed;
     overflow-x: hidden;
     -webkit-text-size-adjust: 100%;
     font-family: var(--fuente-principal);
