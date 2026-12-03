@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desserts Menu - PANAMEX</title>
+
+    <link rel="stylesheet" href="estilo.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet"
+          href="https://db.onlinewebfonts.com/c/e155ad249a01de9057566bb6d6fc9d89?family=Mostra+Nuova+W00+Regular">
+</head>
+<body>
+
+    <header class="encabezado-negro">
+        <h1>Desserts Menu</h1>
+        <p>Sweet &amp; spicy Mexican treats</p>
+    </header>
+
+    <main class="contenedor-opciones">
+        <h2>Desserts</h2>
+        <ul class="lista-opciones">
+            <li>
+                <a href="postre1.html">
+                    <img src="imagenes/cajeta.jpeg" alt="Cajeta">
+                    <h3>Cajeta — $1.00</h3>
+                    <p>Caramel made from goat's milk, often used as a topping for ice cream or pancakes.</p>
+                </a>
+                /a>
+                <button type="button" class="btn-agregar">+ Add to order</button>
+            </li>
+
+            <li>
+                <a href="postre2.html">
+                    <img src="imagenes/piña.jpg" alt="Piña asada picante">
+                    <h3>Spicy Grilled Pineapple — $1.25</h3>
+                    <p>Slices or chunks of pineapple caramelized on a grill or griddle, seasoned with chili powder (such as Tajín or piquín), lime juice, and a pinch of salt for a sweet, smoky, and spicy contrast.</p>
+                </a>
+                /a>
+                <button type="button" class="btn-agregar">+ Add to order</button>
+            </li>
+
+            <li>
+                <a href="postre3.html">
+                    <img src="imagenes/churros.jpg" alt="Churros">
+                    <h3>Churros — $1.50</h3>
+                    <p>Fried dough pastry, sprinkled with sugar and cinnamon, served with chocolate dipping sauce.</p>
+                    </a>
+                <button type="button" class="btn-agregar">+ Add to order</button>
+            </li>
+
+            <li>
+                <a href="postre4.html">
+                    <img src="imagenes/gomita.jpg" alt="Gomitas picantes">
+                    <h3>Spicy Gummies (Gomitas picantes) — $0.50</h3>
+                    <p>Chewy fruit-flavored gummy candies coated in tangy chamoy sauce and chili-lime seasoning.</p>
+                </a>
+                /a>
+                <button type="button" class="btn-agregar">+ Add to order</button>
+            </li>
+        </ul>
+
+        <section id="delivery" class="pedido-panel">
+            <h2>🛒 Online Order</h2>
+            <ul id="lista-pedido" class="lista-pedido"></ul>
+            <p class="total-pedido">Total: $<span id="total-pedido">0.00</span></p>
+            <div class="acciones-pedido">
+                <button type="button" id="btn-vaciar" class="btn-secundario">Clear</button>
+                <button type="button" id="btn-enviar" class="btn-enviar">Send order via WhatsApp</button>
+            </div>
+        </section>
+
+    </main>
+
+</body>
+</html>

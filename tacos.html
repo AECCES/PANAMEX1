@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tacos Menu - PANAMEX</title>
+
+    <link rel="stylesheet" href="estilo.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet"
+          href="https://db.onlinewebfonts.com/c/e155ad249a01de9057566bb6d6fc9d89?family=Mostra+Nuova+W00+Regular">
+</head>
+<body>
+
+    <a href="menu.html" class="btn-back-menu">← Back menu</a>
+
+    <header class="encabezado-negro">
+        <h1>Tacos Menu</h1>
+        <p>Pick your favorite tacos</p>
+    </header>
+
+    <main class="contenedor-opciones">
+        <h2>Tacos</h2>
+        <ul class="lista-opciones">
+            <li data-nombre="Taco al pastor" data-precio="1.00">
+                <a href="taco1.html">
+                    <img src="imagenes/alpastor.webp" alt="Taco al pastor">
+                    <h3>Taco al pastor — $1.00</h3>
+                    <p>Pork marinated in adobo and roasted on a vertical spit, served on a corn tortilla with pineapple, cilantro, and onion.</p>
+                </a>
+                <button type="button" class="btn-agregar">+ Add to order</button>
+            </li>
+
+            <li data-nombre="Taco de carnitas" data-precio="0.50">
+                <a href="taco2.html">
+                    <img src="imagenes/carnitas.jpg" alt="Taco de carnitas">
+                    <h3>Taco de carnitas — $0.50</h3>
+                    <p>Slow-cooked pork, seasoned with herbs and spices, served on a corn tortilla with diced onions, cilantro, and salsa.</p>
+                </a>
+                <button type="button" class="btn-agregar">+ Add to order</button>
+            </li>
+
+            <li data-nombre="Taco de pollo" data-precio="1.50">
+                <a href="taco3.html">
+                    <img src="imagenes/depollo.jpeg" alt="Taco de pollo">
+                    <h3>Taco de pollo — $1.50</h3>
+                    <p>Grilled chicken, marinated in a blend of spices, served on a corn tortilla with diced onions, cilantro, and salsa.</p>
+                </a>
+                <button type="button" class="btn-agregar">+ Add to order</button>
+            </li>
+
+            <li data-nombre="Taco de barbacoa" data-precio="1.75">
+                <a href="taco4.html">
+                    <img src="imagenes/barbacoa.jpeg" alt="Taco de barbacoa">
+                    <h3>Taco de barbacoa — $1.75</h3>
+                    <p>Slow-cooked beef, seasoned with a blend of spices, served on a corn tortilla with diced onions, cilantro, and salsa.</p>
+                </a>
+                <button type="button" class="btn-agregar">+ Add to order</button>
+            </li>
+
+            <li data-nombre="Taco de buche" data-precio="1.00">
+                <a href="taco5.html">
+                    <img src="imagenes/buche.jpeg" alt="Taco de buche">
+                    <h3>Taco de buche — $1.00</h3>
+                    <p>Pork stomach, marinated in a blend of spices, served on a corn tortilla with diced onions, cilantro, and salsa.</p>
+                </a>
+                <button type="button" class="btn-agregar">+ Add to order</button>
+            </li>
+
+            <li data-nombre="Taco de canasta" data-precio="1.25">
+                <a href="taco6.html">
+                    <img src="imagenes/canasta.webp" alt="Taco de canasta">
+                    <h3>Taco de canasta — $1.25</h3>
+                    <p>Soft tacos filled with a variety of ingredients, such as beans, potatoes, and chicharrón, served in a basket.</p>
+                </a>
+                <button type="button" class="btn-agregar">+ Add to order</button>
+            </li>
+
+            <li data-nombre="Tacos dorados" data-precio="1.75">
+                <a href="taco7.html">
+                    <img src="imagenes/dorados.jpeg" alt="Tacos dorados">
+                    <h3>Tacos dorados — $1.75</h3>
+                    <p>Fried tacos filled with a variety of ingredients, such as chicken, beef, or cheese, served with salsa and sour cream.</p>
+                </a>
+                <button type="button" class="btn-agregar">+ Add to order</button>
+            </li>
+
+            <li data-nombre="Kebab" data-precio="2.00">
+                <a href="taco8.html">
+                    <img src="imagenes/kebab.jpg" alt="Kebab">
+                    <h3>Kebab — $2.00</h3>
+                    <p>Seasoned meat, usually beef or lamb, roasted on a vertical spit and served in flatbread with vegetables and sauce.</p>
+                </a>
+                <button type="button" class="btn-agregar">+ Add to order</button>
+            </li>
+
+            <li data-nombre="Quesadilla" data-precio="1.50">
+                <a href="taco9.html">
+                    <img src="imagenes/quesadillas.jpg" alt="Quesadilla">
+                    <h3>Quesadilla — $1.50</h3>
+                    <p>Grilled tortilla filled with cheese and other ingredients, such as mushrooms, squash blossoms, or huitlacoche.</p>
+                </a>
+                <button type="button" class="btn-agregar">+ Add to order</button>
+            </li>
+
+            <li data-nombre="Burrito" data-precio="2.00">
+                <a href="taco10.html">
+                    <img src="imagenes/burritos.jpg" alt="Burrito">
+                    <h3>Burrito — $2.00</h3>
+                    <p>Flour tortilla filled with a variety of ingredients, such as beans, rice, meat, and cheese, rolled up and served with salsa.</p>
+                </a>
+                <button type="button" class="btn-agregar">+ Add to order</button>
+            </li>
+        </ul>
+
+        <section id="delivery" class="pedido-panel">
+            <h2>🛒 Online Order</h2>
+            <ul id="lista-pedido" class="lista-pedido"></ul>
+            <p class="total-pedido">Total: $<span id="total-pedido">0.00</span></p>
+            <div class="acciones-pedido">
+                <button type="button" id="btn-vaciar" class="btn-secundario">Clear</button>
+                <button type="button" id="btn-enviar" class="btn-enviar">Send order via WhatsApp</button>
+            </div>
+        </section>
+    </main>
+
+    <script src="pedido.js"></script>
+</body>
+</html>
